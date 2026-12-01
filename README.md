@@ -9,7 +9,9 @@ PResolver es una iniciativa que nace del deseo de comprender el mundo y comparti
 - [Propósito](PURPOSE.md): formulación acordada el 1 de diciembre de 2026.
 - [Genealogía humana y conceptual](ORIGIN.md): antecedentes testimoniales y relación con VSlices.
 - [Principios en descubrimiento](PRINCIPLES.md): candidatos pendientes de revisión y adopción.
-- [Registro de continuidad de la conversación](constitution/2026-12-01.md): decisiones, hipótesis y punto de continuación.
+- [Registro de continuidad de la conversación](constitution/2026-12-01.md): primera etapa del descubrimiento.
+- [Primera síntesis, conservada como antecedente](constitution/2026-12-01-synthesis-candidate.md): seis orientaciones candidatas, posteriormente reconsideradas.
+- **[Registro integral y distinción de ámbitos](constitution/2026-12-01-integral-discovery.md):** acuerdos, los 27 candidatos, historia, ejecución, correcciones y modelo organizativo pendiente.
 
 Estos documentos amplían la identidad de la iniciativa; no representan la adopción o consolidación de productos, métodos, contratos o implementaciones.
 
