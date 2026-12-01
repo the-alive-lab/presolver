@@ -1,10 +1,21 @@
 # PResolver
 
-PResolver es una iniciativa dedicada a comprender cómo abordar, resolver, continuar y revisar problemas preservando la continuidad del conocimiento relevante. Esta es su superficie de trabajo propia, **inicializada de forma mínima**; no representa aún la adopción o consolidación de productos, métodos, contratos o implementaciones.
+**Hacer del mundo algo más entendible para todos.**
+
+PResolver es una iniciativa que nace del deseo de comprender el mundo y compartir esa comprensión. Estudia, entre otros medios, cómo abordar, resolver, continuar y revisar problemas preservando la continuidad del conocimiento relevante.
+
+## Constitución conceptual en curso
+
+- [Propósito](PURPOSE.md): formulación acordada el 1 de diciembre de 2026.
+- [Genealogía humana y conceptual](ORIGIN.md): antecedentes testimoniales y relación con VSlices.
+- [Principios en descubrimiento](PRINCIPLES.md): candidatos pendientes de revisión y adopción.
+- [Registro de continuidad de la conversación](constitution/2026-12-01.md): decisiones, hipótesis y punto de continuación.
+
+Estos documentos amplían la identidad de la iniciativa; no representan la adopción o consolidación de productos, métodos, contratos o implementaciones.
 
 ## Fuente conceptual vigente
 
-Mientras no exista una transferencia y adopción explícitas de definiciones, la entrada canónica es [vslices/ideas/proyectos/p-resolver/README.md](https://github.com/vslices/ideas/blob/main/proyectos/p-resolver/README.md). El material de ese directorio conserva la genealogía, las hipótesis, los límites y las definiciones pertinentes. Este repositorio no sustituye retroactivamente esa autoridad ni presume que todo lo allí propuesto esté validado.
+Para las hipótesis arquitectónicas y definiciones técnicas anteriores, mientras no exista una transferencia y adopción explícitas, la entrada canónica sigue siendo [vslices/ideas/proyectos/p-resolver/README.md](https://github.com/vslices/ideas/blob/main/proyectos/p-resolver/README.md). El material de ese directorio conserva la genealogía, las hipótesis, los límites y las definiciones pertinentes. Este repositorio no sustituye retroactivamente esa autoridad ni presume que todo lo allí propuesto esté validado.
 
 ## Uso para el caso supervisado S
 
@@ -21,7 +32,7 @@ Protocolo de investigación: [XFR-STU-001, Caso S](https://github.com/vslices/re
 
 ## Estado
 
-**Bootstrap documental mínimo.** No se han producido aquí abstracciones del Caso S. La adopción de definiciones y la fusión de propuestas requieren decisión explícita de Hernán.
+**Constitución conceptual en curso.** El propósito se ha formulado explícitamente; los principios y demás definiciones siguen en descubrimiento. No se han producido aquí abstracciones del Caso S. La adopción de definiciones y la fusión de propuestas requieren decisión explícita de Hernán.
 
 ## Reutilización canónica para postulaciones y financiamiento
 
