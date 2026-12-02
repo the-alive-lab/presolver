@@ -4,6 +4,11 @@
 
 Esta carpeta corresponde exclusivamente al **descubrimiento de la realización candidata** `arquitectura-de-resolucion`, y no a la identidad de la iniciativa PResolver.
 
+## Organización de esta exploración
+
+- [Mapa de transferencia candidata](mapa-fuente-historica.md): fuentes, destinos y límites de autoridad.
+- [Orientaciones candidatas O1–O3](../orientaciones/README.md): propuestas no adoptadas.
+
 ## Fuentes de materia prima
 
 - [Fuente histórica de PResolver en vslices/ideas](https://github.com/vslices/ideas/blob/main/proyectos/p-resolver/README.md): origen de las hipótesis acerca de continuidad del conocimiento, porquear/porquenuar, responsabilidad de resolución reproducible, metaestructuras, estructuras, artifacts, productos y especializaciones; **sigue siendo la fuente conceptual previa no transferida**.
