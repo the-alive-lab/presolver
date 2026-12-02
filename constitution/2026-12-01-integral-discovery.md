@@ -8,7 +8,7 @@
 Durante la constitución conversacional se formularon 27 candidatos C01–C27, posteriormente sintetizados en seis orientaciones candidatas y un concepto de resolución. La revisión posterior detectó que esa síntesis **mezcló identidad de la iniciativa con compromisos y mecanismos de una realización concreta**. El fundador confirmó expresamente la distinción y pidió **anotar todo antes de reconsiderar su organización**.
 
 Se conserva:
-- [propósito](../PURPOSE.md), [genealogía](../ORIGIN.md) y [primeros ocho candidatos](../PRINCIPLES.md);
+- [propósito](../identidad/proposito.md), [genealogía](../historia/origen.md) y [primeros ocho candidatos](../descubrimiento/principios-candidatos.md);
 - [registro inicial](2026-12-01.md);
 - [primera síntesis de seis orientaciones](2026-12-01-synthesis-candidate.md), **superada como propuesta de clasificación**, no borrada como antecedente;
 - [fuente histórica arquitectónica](https://github.com/vslices/ideas/blob/main/proyectos/p-resolver/README.md), cuyo estatus se conserva;
@@ -157,7 +157,7 @@ La continuidad semántica se reconoce en [TDidacta O1](https://github.com/the-al
 | C26 | Resolución cuestionable | E |
 | C27 | Guiar y apoyar en aciertos y errores | I, E |
 
-El registro [C01–C08](../PRINCIPLES.md) conserva su redacción completa. C09–C27 se formularon durante el diálogo posterior y aparecen en la [primera síntesis](2026-12-01-synthesis-candidate.md); esta tabla **revisa su ámbito, no su validez**.
+El registro [C01–C08](../descubrimiento/principios-candidatos.md) conserva su redacción completa. C09–C27 se formularon durante el diálogo posterior y aparecen en la [primera síntesis](2026-12-01-synthesis-candidate.md); esta tabla **revisa su ámbito, no su validez**.
 
 ## 5. Primera síntesis y corrección posterior
 

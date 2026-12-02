@@ -8,7 +8,7 @@
 
 > **Hacer del mundo algo más entendible para todos.**
 
-La definición vigente está en [PURPOSE.md](../PURPOSE.md). Esta síntesis no la modifica.
+La definición vigente está en [PURPOSE.md](../identidad/proposito.md). Esta síntesis no la modifica.
 
 ### Identidad interpretativa candidata
 
@@ -119,7 +119,7 @@ Una resolución puede comprender convergencia, fusión, coexistencia, especializ
 | C26 Resolución cuestionable | O4 |
 | C27 Guiar y apoyar en aciertos y errores | O6 |
 
-**Estado documental:** C01–C08 ya estaban registrados en [PRINCIPLES.md](../PRINCIPLES.md). C09–C27 se recuperan de la conversación de constitución y se trazan aquí sin pretender que fuesen aprobados ni que hayan sido promovidos previamente al canon.
+**Estado documental:** C01–C08 ya estaban registrados en [PRINCIPLES.md](../descubrimiento/principios-candidatos.md). C09–C27 se recuperan de la conversación de constitución y se trazan aquí sin pretender que fuesen aprobados ni que hayan sido promovidos previamente al canon.
 
 ## 6. Conceptos que no debemos confundir
 
@@ -173,6 +173,6 @@ Próxima revisión sugerida:
 
 ## 10. Genealogía y motivación
 
-Consultar [ORIGIN.md](../ORIGIN.md). La curiosidad infantil, la enseñanza, el descubrimiento de desconocidos nuevos mediante preguntas, el conocimiento entendido como gas, el ouroboros de retroalimentación y la historia Quicker → VSlices son antecedentes para interpretar esta síntesis, **no pruebas empíricas de validez universal**.
+Consultar [ORIGIN.md](../historia/origen.md). La curiosidad infantil, la enseñanza, el descubrimiento de desconocidos nuevos mediante preguntas, el conocimiento entendido como gas, el ouroboros de retroalimentación y la historia Quicker → VSlices son antecedentes para interpretar esta síntesis, **no pruebas empíricas de validez universal**.
 
 Esta síntesis es una **proyección editorial revisable** de un proceso de descubrimiento. No borra las formulaciones originales ni sustituye su procedencia.

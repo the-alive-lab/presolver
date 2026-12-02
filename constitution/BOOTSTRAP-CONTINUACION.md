@@ -28,7 +28,7 @@ No identifiques PResolver como iniciativa con la actual arquitectura general de 
    - `constitution/CHECKPOINT-2026-12-02.md`
    - `constitution/2026-12-01-integral-discovery.md`
    - `constitution/2026-12-01-synthesis-candidate.md`
-   - `PURPOSE.md`, `ORIGIN.md`, `PRINCIPLES.md`, `README.md`
+   - `identidad/proposito.md`, `historia/origen.md`, `descubrimiento/principios-candidatos.md`, `README.md`
    - `https://github.com/vslices/ideas/blob/main/proyectos/p-resolver/README.md` (autoridad histórica conceptual/arquitectónica no transferida)
    - Para contraste editorial: `https://github.com/the-alive-lab/tdidacta/blob/main/orientation/README.md`, `foundations/README.md`, `concepts/README.md`, `tensions/README.md`.
 3. Comprueba que la estructura española existe y que sus carpetas están aún sin contenido significativo.

@@ -22,4 +22,4 @@ Su relación con los flavors es bidireccional: las especializaciones pueden real
 
 El propósito es un acuerdo explícito de esta conversación. La eventual condición de inmutabilidad, los mecanismos formales de revisión y las demás definiciones constitutivas no se han acordado todavía.
 
-Véanse [genealogía](../historia/origen.md), [principios candidatos](../PRINCIPLES.md) y [registro de constitución](../constitution/2026-12-01.md).
+Véanse [genealogía](../historia/origen.md), [principios candidatos](../descubrimiento/principios-candidatos.md) y [registro de constitución](../constitution/2026-12-01.md).

@@ -25,7 +25,7 @@ La realización presente no define ni agota la identidad de la iniciativa. La ex
 
 El «para todos» incorpora la vocación de enseñanza; no implica imponer profundización a cada persona ni identificar comprensión con automatización, tecnología, una metodología o una arquitectura específica.
 
-La formulación está en [PURPOSE.md](../PURPOSE.md). No se ha acordado formalmente declararla inmutable.
+La formulación está en [PURPOSE.md](../identidad/proposito.md). No se ha acordado formalmente declararla inmutable.
 
 ## 3. Organización aprobada y físicamente implementada
 
@@ -81,12 +81,12 @@ La organización debe ser **reconstruible y compatible con maneras de operar de 
 
 La fuente canónica debe evitar inferencias ocultas, duplicación de definiciones y cambios silenciosos de autoridad. Las referencias no transfieren propiedad ni confieren automáticamente aprobación.
 
-## 5. Documentos que existen y NO se han movido
+## 5. Inventario histórico de documentos al corte del checkpoint
 
 - [README.md](../README.md): entrada actual, propósito, estado y protocolo Caso S.
-- [PURPOSE.md](../PURPOSE.md): propósito explícito.
-- [ORIGIN.md](../ORIGIN.md): genealogía y motivaciones humanas, Quicker/VSlices y porquear.
-- [PRINCIPLES.md](../PRINCIPLES.md): candidatos C01–C08.
+- [identidad/proposito.md](../identidad/proposito.md): propósito explícito (ubicación actual; originalmente `PURPOSE.md`).
+- [historia/origen.md](../historia/origen.md): genealogía y motivaciones humanas, Quicker/VSlices y porquear (originalmente `ORIGIN.md`).
+- [descubrimiento/principios-candidatos.md](../descubrimiento/principios-candidatos.md): candidatos C01–C08 (originalmente `PRINCIPLES.md`).
 - [constitution/2026-12-01.md](2026-12-01.md): registro inicial de constitución.
 - [constitution/2026-12-01-synthesis-candidate.md](2026-12-01-synthesis-candidate.md): primera síntesis de C01–C27 en seis orientaciones; **clasificación posteriormente reconsiderada**, conservada como antecedente.
 - [constitution/2026-12-01-integral-discovery.md](2026-12-01-integral-discovery.md): registro más completo, con los 27 candidatos, decisiones, distinción iniciativa/ejecución, mapa de ámbitos y tensiones.
